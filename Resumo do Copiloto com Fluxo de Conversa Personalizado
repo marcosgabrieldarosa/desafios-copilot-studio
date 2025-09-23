@@ -1,0 +1,12 @@
+**Resumo do Trabalho – Microsoft Copilot Studio**
+
+
+Neste trabalho, o foco foi desenvolver um copiloto personalizado utilizando o Microsoft Copilot Studio, explorando desde o início do projeto até a otimização das interações com o usuário. 
+O objetivo central consistiu em criar um copiloto capaz de conduzir diálogos mais precisos e eficientes, adaptando-se ao tema escolhido e às necessidades do usuário.
+O projeto começou aprendendo a **iniciar um copiloto do zero**, entendendo as configurações iniciais e os passos necessários para criar um fluxo de conversa funcional.
+Em seguida, foi possível **personalizar os tópicos**, definindo de maneira clara o escopo de atuação do copiloto e ajustando como ele responderia a diferentes situações.
+Um ponto importante abordado foi a **personalização das mensagens de erro**, tornando a comunicação mais amigável e compreensível, melhorando a experiência do usuário ao interagir com o sistema. 
+Além disso, a **qualidade das respostas** foi aprimorada utilizando o **GenAI**, garantindo respostas mais precisas e contextualizadas dentro do fluxo de diálogo criado.
+O resultado final foi a criação de um **copiloto otimizado**, capaz de conduzir conversas de forma eficiente, com tópicos bem estruturados, mensagens claras e respostas de qualidade superior, evidenciando 
+o aprendizado prático das ferramentas e recursos do Microsoft Copilot Studio.
+
