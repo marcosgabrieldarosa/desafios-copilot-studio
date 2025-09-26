@@ -1,0 +1,15 @@
+**Resumo do Trabalho – Análise de Sentimentos com Language Studio no Azure AI**
+
+---------------------------------
+
+Este trabalho teve como objetivo aprofundar o entendimento sobre as ferramentas de análise de fala e linguagem da **Microsoft Azure**, por meio da realização de um LAB voltado ao uso do **Azure Speech Studio** e do **Language Studio**. 
+A proposta central foi compreender como essas tecnologias podem ser aplicadas de forma prática, desde o reconhecimento de fala até a análise linguística, permitindo a criação de soluções mais completas em Inteligência Artificial.
+O processo iniciou-se com a exploração do **Azure Speech Studio**, ferramenta voltada ao processamento de fala, na qual foi possível observar como a plataforma realiza o reconhecimento automático de voz e a transformação desse conteúdo em texto. 
+Essa etapa foi fundamental para perceber o funcionamento da captura e interpretação da linguagem falada, abrindo caminho para a aplicação em cenários de atendimento, acessibilidade e automação de processos.
+Na sequência, foi realizada a utilização do Language Studio, onde o foco esteve na **análise linguística e de sentimentos**. Aqui, trabalhou-se com textos e transcrições, analisando como a IA identifica emoções, intenções e o contexto presente nas palavras. 
+Esse recurso trouxe clareza sobre o potencial de compreender melhor a comunicação humana, oferecendo insights valiosos que podem ser aplicados em diversas áreas, como análise de feedback de clientes, suporte automatizado e até monitoramento de redes sociais.
+Ao integrar as duas ferramentas, ficou evidente o conceito central do LAB: a **integração entre reconhecimento de fala e análise de linguagem**, resultando em soluções completas e inteligentes. O aprendizado prático permitiu experimentar, em um nível que vai do básico até o mais avançado, 
+como essas ferramentas podem ser configuradas e aplicadas, consolidando o entendimento de suas funcionalidades e ampliando a visão sobre seu potencial de uso no mundo real.
+O resultado foi o desenvolvimento de habilidades práticas na utilização dessas tecnologias, destacando-se a importância de compreender não apenas a teoria, mas também a implementação de soluções de IA voltadas para fala e linguagem. Assim, este LAB contribuiu para um aprendizado sólido e aplicável, 
+reforçando a capacidade de explorar as inovações da Azure no contexto da Inteligência Artificial.
+
